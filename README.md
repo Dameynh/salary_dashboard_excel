@@ -6,7 +6,7 @@ An interactive Excel dashboard designed to explore salary trends across data-rel
 
 The project focuses on transforming raw job market data into an accessible visual dashboard, allowing users to explore compensation trends and compare salaries across different categories.
 
-## Dashboard
+## Dashboard Features
 
 The dashboard provides insights into:
 
@@ -14,6 +14,10 @@ The dashboard provides insights into:
 - **Geographical Distribution:** Country-level comparison of median salaries.
 - **Employment Types:** Exploration of salary trends across different job schedules.
 - **Interactive Filtering:** Dynamic selections to explore salary information based on different criteria.
+
+## Dashboard Preview
+
+![Salary Dashboard Preview](Salary_Dashboard_Preview.png)
 
 ## Tools & Excel Features
 
@@ -36,4 +40,5 @@ The dataset was provided as part of the accompanying learning materials.
 ## Acknowledgement
 
 Developed as a practical Excel learning project, following an online tutorial and using its accompanying dataset. The dashboard was built as an exercise in applying Excel's analytical and visualisation capabilities.
+---------------------------------------------------------------------------------------------------------------------------------------------
 Tutorial: [Excel Salary Dashboard – YouTube](https://www.youtube.com/watch?v=pCJ15nGFgVg&t=6637s)
