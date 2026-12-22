@@ -41,4 +41,4 @@ The dataset was provided as part of the accompanying learning materials.
 
 Developed as a practical Excel learning project, following an online tutorial and using its accompanying dataset. The dashboard was built as an exercise in applying Excel's analytical and visualisation capabilities.
 ---------------------------------------------------------------------------------------------------------------------------------------------
-Tutorial: [Excel Salary Dashboard – YouTube](https://www.youtube.com/watch?v=pCJ15nGFgVg&t=6637s)
+Tutorial: [Excel for Data Analytics - Full Course for Beginners](https://www.youtube.com/watch?v=pCJ15nGFgVg&t=6637s)
